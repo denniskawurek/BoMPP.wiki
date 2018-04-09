@@ -1,0 +1,44 @@
+To run the bot you have to create `config.json` file in your storage directory. The `config.json` has two tasks:
+
+1. provide the bots access data
+2. provide the available commands
+
+In the following you see an example of the structure.
+
+```
+{
+	"bot": {
+                "jid": "jid@domain.com",
+                "pwd": "BetterPasswordThanThis",
+                "max_threads": "2",
+                "queue_size" : "10"
+	},
+	"cmds": [
+                {
+                 "cmd": "lampp",
+                 "exec_type": "",
+                 "script": "/home/dennis/scripts/lampp.sh",
+                 "description": "Starts lampp"
+                }, {
+                 "cmd": "say_hi",
+                 "exec_type": "python3.5",
+                 "script": "/home/dennis/scripts/echo.py",
+                 "description": "Echos Hello world."
+                }, {
+                 "cmd": "show_list",
+                 "exec_type": "/opt/lampp/bin/php",
+                 "script": "/home/dennis/scripts/show_list.php",
+                 "description": "Prints a list."
+                }
+                ]
+}
+```
+
+The `bot` object is required. Otherwise you will get an error that you have to define it correctly.
+Of course you will not be able to execute scripts if you don't deliver a `cmd` object.
+
+The `cmd` object has the following structure:
+* `"cmd"` - the command which will be called by the client.
+* `"exec_type"` - the type of execution. You can leave it empty when there is no path to a executable or a command to execute the script needed (e.g. if you want to call a bash script).
+* `"script"` - the absolute path to the executable.
+* `"description"` - will be printed if you call `/commands` or a false command.
