@@ -11,7 +11,8 @@ In the following you see an example of the structure.
                 "jid": "jid@domain.com",
                 "pwd": "BetterPasswordThanThis",
                 "max_threads": "2",
-                "queue_size" : "10"
+                "queue_size" : "10",
+                "enable_xmpp_debug": false
 	},
 	"cmds": [
                 {
@@ -36,6 +37,8 @@ In the following you see an example of the structure.
 
 The `bot` object is required. Otherwise you will get an error that you have to define it correctly.
 Of course you will not be able to execute scripts if you don't deliver a `cmd` object.
+However you can add `enable_xmpp_debug` and set it to true to enable the XMPP debug mode (provided by Smack). This value is not required! If it is not available debug mode will be disabled.
+Dynamic enabling/disabling debug mode doesn't work.
 
 The `cmd` object has the following structure:
 * `"cmd"` - the command which will be called by the client.
