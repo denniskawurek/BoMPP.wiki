@@ -37,6 +37,7 @@ In the following you see an example of the structure.
 
 The `bot` object is required. Otherwise you will get an error that you have to define it correctly.
 Of course you will not be able to execute scripts if you don't deliver a `cmd` object.
+
 However you can add `enable_xmpp_debug` and set it to true to enable the XMPP debug mode (provided by Smack). This value is not required! If it is not available debug mode will be disabled.
 Dynamic enabling/disabling debug mode doesn't work.
 
