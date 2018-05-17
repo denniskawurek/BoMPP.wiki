@@ -10,9 +10,11 @@ In the following you see an example of the structure.
 	"bot": {
                 "jid": "jid@domain.com",
                 "pwd": "BetterPasswordThanThis",
+                "admin_jid": "adminJID@domain.com",
+                "listen_only_admin": true|false,
                 "max_threads": "2",
                 "queue_size" : "10",
-                "enable_xmpp_debug": false
+                "enable_xmpp_debug": true|false
 	},
 	"cmds": [
                 {
@@ -31,14 +33,14 @@ In the following you see an example of the structure.
                  "script": "/home/dennis/scripts/show_list.php",
                  "description": "Prints a list."
                 }
-                ]
+         ]
 }
 ```
 
 The `bot` object is required. Otherwise you will get an error that you have to define it correctly.
 Of course you will not be able to execute scripts if you don't deliver a `cmd` object.
 
-However you can add `enable_xmpp_debug` and set it to true to enable the XMPP debug mode (provided by Smack). This value is not required! If it is not available debug mode will be disabled.
+However you can add `enable_xmpp_debug` and set it to `true` to enable the XMPP debug mode (provided by Smack). This value is not required! If it is not available debug mode will be disabled.
 Dynamic enabling/disabling debug mode doesn't work.
 
 The `cmd` object has the following structure:
