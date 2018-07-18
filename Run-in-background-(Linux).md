@@ -21,7 +21,7 @@ After=network.target
 
 [Service]
 WorkingDirectory=/home/dennis/bompp
-ExecStart=/usr/lib/jvm/jdk1.8.0_151/jre/bin/java -jar bompp.jar -p /home/dennis/bompp_store/
+ExecStart=/usr/lib/jvm/jdk1.8.0_151/jre/bin/java -jar /home/dennis/bompp/bompp.jar -p /home/dennis/bompp_store/
 Restart=always
 StandardOutput=syslog
 StandardError=syslog
