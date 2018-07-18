@@ -3,5 +3,5 @@ Here is the architecture displayed in the [FMC Modelling Language](http://www.fm
 
 [![Architecture of BoMPP](https://dkwr.de/images/bompp_architecture.svg)](https://dkwr.de/images/bompp_architecture.svg)
 **Notes:**
-* *Scripts* is here like an agent.
+* *Scripts* is here equivalent to an agent.
 * *OmemoController* is not displayed here.
