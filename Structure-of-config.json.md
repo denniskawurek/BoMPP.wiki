@@ -15,7 +15,7 @@ In the following you see an example of the structure.
                 "max_threads": "2",
                 "queue_size" : "10",
                 "enable_xmpp_debug": true|false,
-                "notify_admin_on_startup": true
+                "notify_admin_on_startup": true|false
 	},
 	"cmds": [
                 {
