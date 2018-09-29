@@ -14,7 +14,8 @@ In the following you see an example of the structure.
                 "listen_only_admin": true|false,
                 "max_threads": "2",
                 "queue_size" : "10",
-                "enable_xmpp_debug": true|false
+                "enable_xmpp_debug": true|false,
+                "notify_admin_on_startup": true
 	},
 	"cmds": [
                 {
@@ -50,3 +51,4 @@ The `cmd` object has the following structure:
 * `"exec_type"` - the type of execution. You can leave it empty when there is no path to a executable or a command to execute the script needed (e.g. if you want to call a bash script).
 * `"script"` - the absolute path to the executable.
 * `"description"` - will be printed if you call `/commands` or a false command.
+* `"notify_admin_on_startup"` - if shall send a message to admin after bot started.
