@@ -42,3 +42,9 @@ After this you should reload the daemon.
 
 Now you can access the bompp service with all known commands like
 `sudo service bompp start`
+
+## Troubleshooting
+
+If the service is not starting on boot, you should use the `reenable` command:
+
+`sudo systemctl reenable bompp`
